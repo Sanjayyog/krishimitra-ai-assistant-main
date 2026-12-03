@@ -92,6 +92,11 @@ export default defineConfig({
     // Bind to all interfaces so WebContainer's server-ready event fires.
     host: true,
     port: 5173,
+    // Preview hosts come from the environment, never from this file.
+    allowedHosts: (process.env.KM_ALLOWED_HOSTS ?? "")
+      .split(",")
+      .map((value) => value.trim())
+      .filter(Boolean),
     // Keep HMR on, but disable full-screen error overlay
     hmr: {
       overlay: false,
