@@ -1,0 +1,9 @@
+{
+  "name": "krishimitra-ai-assistant-main",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Legacy Root Directory compatibility wrapper. The real KrishiMitra AI app (package.json, src/, public/, vite.config.ts) lives one level up and this folder only tells Vercel how to build it.",
+  "scripts": {
+    "build": "cd .. && npm run build -- --outDir krishimitra-ai-assistant-main/dist"
+  }
+}
