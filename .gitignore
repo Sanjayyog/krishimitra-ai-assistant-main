@@ -5,3 +5,4 @@ node_modules
 dist
 backend/__pycache__/
 .venv/
+/freebuff-sites-build/
