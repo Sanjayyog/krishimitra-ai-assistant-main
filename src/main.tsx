@@ -8,6 +8,7 @@ import React, { StrictMode, useEffect, lazy, Suspense } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router";
 import { LanguageProvider } from "@/context/LanguageContext";
+import { OfflineScreen } from "@/pwa/OfflineScreen";
 import "./index.css";
 
 // Lazy load route components for better code splitting
@@ -237,6 +238,7 @@ createRoot(document.getElementById("root")!).render(
               </Routes>
             </Suspense>
           </BrowserRouter>
+          <OfflineScreen />
           <Toaster />
         </LanguageProvider>
       </ConvexAuthProvider>

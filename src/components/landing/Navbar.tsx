@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { ArrowRight, Leaf, LogIn, Menu, X } from "lucide-react";
+import { InstallAppButton } from "@/pwa/InstallAppButton";
 import { useAuth } from "@/hooks/use-auth";
 
 const NAV_LINKS = [
@@ -75,6 +76,7 @@ export function Navbar() {
         </nav>
 
         <div className="hidden items-center gap-2 sm:flex">
+          <InstallAppButton />
           <Link
             to={accountHref}
             className="liquid-glass liquid-glass--tint relative inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[11.5px] font-medium text-white/85 transition-colors hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-300"
@@ -125,6 +127,7 @@ export function Navbar() {
             ))}
           </nav>
           <div className="mt-2 grid gap-2 border-t border-white/10 pt-3">
+            <InstallAppButton block />
             <Link
               to={accountHref}
               onClick={() => setOpen(false)}

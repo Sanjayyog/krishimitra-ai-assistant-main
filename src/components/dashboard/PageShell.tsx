@@ -4,6 +4,7 @@ import { useLang } from "@/context/LanguageContext";
 import { LangSwitcher } from "@/components/LangSwitcher";
 import { GuestBanner } from "@/components/GuestBanner";
 import { BottomNav } from "@/components/BottomNav";
+import { InstallAppButton } from "@/pwa/InstallAppButton";
 import { useAuth } from "@/hooks/use-auth";
 
 /**
@@ -21,7 +22,7 @@ export function PageShell({
 }) {
   const { t } = useLang();
   const navigate = useNavigate();
-  const { user, signOut } = useAuth();
+  const { signOut } = useAuth();
 
   return (
     <div className="nb-dots min-h-screen bg-[#f5f0e6] pb-20 text-[#141414]">
@@ -38,7 +39,8 @@ export function PageShell({
               </p>
             </div>
           </div>
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center justify-end gap-3">
+            <InstallAppButton tone="light" />
             <LangSwitcher />
             <button
               type="button"

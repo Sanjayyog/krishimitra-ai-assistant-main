@@ -34,6 +34,7 @@ import { DigitalFarmCard } from "@/components/DigitalFarmCard";
 import { FarmCalendarCard } from "@/components/FarmCalendarCard";
 import { AgricultureUpdates } from "@/components/AgricultureUpdates";
 import { IconBadge } from "@/components/IconBadge";
+import { InstallAppButton } from "@/pwa/InstallAppButton";
 import { useAuth } from "@/hooks/use-auth";
 import { useLang } from "@/context/LanguageContext";
 import { api } from "@/convex/_generated/api";
@@ -1201,7 +1202,8 @@ export default function Dashboard() {
               </p>
             </div>
           </div>
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center justify-end gap-3">
+            <InstallAppButton tone="light" />
             <AlertBell demoMode={sampleFarmLoaded || !hasConvexUrl} />
             <LangSwitcher />
             {user ? (
