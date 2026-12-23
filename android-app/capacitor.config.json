@@ -1,0 +1,12 @@
+{
+  "appId": "ai.krishimitra.assistant",
+  "appName": "KrishiMitra AI",
+  "webDir": "www",
+  "backgroundColor": "#f0fdf4",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

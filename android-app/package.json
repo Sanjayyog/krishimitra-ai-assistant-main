@@ -1,0 +1,17 @@
+{
+  "name": "krishimitra-ai-android",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Android APK wrapper (Capacitor) for the KrishiMitra AI web app built from ../dist",
+  "scripts": {
+    "sync": "node ./sync.mjs",
+    "build:apk": "node ./sync.mjs && cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}

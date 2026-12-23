@@ -6,3 +6,14 @@ dist
 backend/__pycache__/
 .venv/
 /freebuff-sites-build/
+
+# Android APK wrapper (Capacitor): dependencies, generated web copy and build output
+android-app/www
+android-app/android/.gradle
+android-app/android/build
+android-app/android/app/build
+android-app/android/capacitor-cordova-android-plugins/build
+android-app/android/local.properties
+android-app/android/app/src/main/assets/public
+android-app/android/app/src/main/assets/capacitor.config.json
+android-app/android/app/src/main/assets/capacitor.plugins.json
